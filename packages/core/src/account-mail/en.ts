@@ -2,7 +2,7 @@ import type { AccountMailEntry, AccountMailKind, MailPhraseKey } from "../accoun
 
 export const en = {
   welcome: {
-    subject: "Welcome to MepMail",
+    subject: "Welcome to BreezeMail",
     body: [
       "Hi {name}, your account is ready.",
       "First add a sending domain and publish its DNS records; sends go out the moment it verifies.",
@@ -12,7 +12,7 @@ export const en = {
     muted: ["Docs: {docsUrl}"],
   },
   password_changed: {
-    subject: "Your MepMail password was changed",
+    subject: "Your BreezeMail password was changed",
     body: [
       "The password for {email} was just changed and every other session was signed out.",
       "If this was you, nothing to do. If it wasn't, reset it now — that signs out whoever did it — and review your API keys and connected apps.",
@@ -20,9 +20,9 @@ export const en = {
     button: "Reset password",
   },
   "mcp.connected": {
-    subject: "{app} is connected to your MepMail account",
+    subject: "{app} is connected to your BreezeMail account",
     body: [
-      "You allowed {app} to act on {team} through the MepMail MCP server with these permissions: {scopes}.",
+      "You allowed {app} to act on {team} through the BreezeMail MCP server with these permissions: {scopes}.",
       "It can do there what you can do, in your name, until you revoke it.",
     ],
     button: "Review connected apps",
@@ -200,7 +200,7 @@ export const en = {
     button: "Open broadcasts",
     extra: {
       complaints:
-        "the complaint rate exceeded the internal MepMail policy of 0.08% in the rolling 24-hour window.",
+        "the complaint rate exceeded the internal BreezeMail policy of 0.08% in the rolling 24-hour window.",
       report: "an abuse report was received.",
       manual: "see the note below.",
       note: "Note from the operator: {note}",
@@ -362,7 +362,7 @@ export const en = {
     },
   },
   "activation.add_domain": {
-    subject: "Just your domain left to start sending with MepMail",
+    subject: "Just your domain left to start sending with BreezeMail",
     body: [
       "Your team {team} is ready. To send email to any address, add the domain your messages come from, such as yourcompany.com.",
       "It takes three DNS records. The page shows exactly what to copy into your DNS provider (Cloudflare, GoDaddy, Namecheap and others) and checks on its own until they show up, usually within five minutes.",
@@ -383,7 +383,7 @@ export const en = {
     ],
   },
   "activation.help": {
-    subject: "Need a hand getting started with MepMail?",
+    subject: "Need a hand getting started with BreezeMail?",
     body: [
       "Your team {team} has no verified domain yet, so sending is limited to the test message to your own address.",
       "If something got in the way (DNS, your provider, n8n, SMTP or the API), chat with us and we will sort it out together.",
@@ -392,7 +392,7 @@ export const en = {
     muted: ["Rather do it yourself? The step-by-step guide is at {docsUrl}"],
   },
   "activation.first_email": {
-    subject: "Your first email with MepMail in 2 minutes",
+    subject: "Your first email with BreezeMail in 2 minutes",
     body: [
       "Try the first-email walkthrough for {team}: open the demo, send to your own verified address and check the result.",
       "You can use the demo before verifying a sending domain. You do not need to activate Free or change the plan you already chose.",
@@ -401,7 +401,7 @@ export const en = {
     muted: ["Need a hand? Open support: {supportUrl}"],
   },
   "activation.day7": {
-    subject: "Need a hand with your first MepMail email?",
+    subject: "Need a hand with your first BreezeMail email?",
     body: [
       "There is no first email on record for {team} yet. The demo sends to your own verified address and is a quick way to try it.",
       "If an integration or a DNS step is holding you up, open support and tell us where you got stuck. Your current plan stays as it is.",
@@ -450,7 +450,7 @@ export const en = {
         "{team}'s mailboxes use {used} of the {limit} of storage in the plan. When it is full, receiving pauses and new drafts are refused; stored mail stays readable.",
       upgrade:
         "To get more now, move to the {next} plan in Mail; the difference is charged at once.",
-      largest: "Equipe is the largest plan. Write to suporte@mepmail.dev if your team needs more.",
+      largest: "Equipe is the largest plan. Write to suporte@breez.email if your team needs more.",
     },
   },
   "mailbox.usage_reached": {
@@ -476,7 +476,7 @@ export const en = {
         "{team}'s mailboxes use all {limit} of storage in the plan. Receiving is paused and new drafts are refused; stored mail stays readable.",
       upgrade:
         "To get more now, move to the {next} plan in Mail; the difference is charged at once.",
-      largest: "Equipe is the largest plan. Write to suporte@mepmail.dev if your team needs more.",
+      largest: "Equipe is the largest plan. Write to suporte@breez.email if your team needs more.",
     },
   },
   "mailbox.receiving_paused": {
@@ -496,7 +496,7 @@ export const en = {
       resumeStorage: "Receiving starts again by itself once storage is below the limit.",
       upgrade:
         "To receive again now, move to the {next} plan in Mail; the difference is charged at once.",
-      largest: "Equipe is the largest plan. Write to suporte@mepmail.dev if your team needs more.",
+      largest: "Equipe is the largest plan. Write to suporte@breez.email if your team needs more.",
     },
   },
 } as const satisfies Record<AccountMailKind, AccountMailEntry>;
