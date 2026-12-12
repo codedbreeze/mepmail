@@ -1,35 +1,35 @@
 {
   "terms": {
     "title": "Terms of Service",
-    "updated": "Last updated: October 22, 2026",
-    "intro": "These terms govern your access to and use of MepMail, an email service operated by Je4nDev (\"we\", \"us\") with two products: Send, for transactional and permission-based marketing email, and Mail, for mailboxes on your own domain. By creating an account or using the service, you agree to these terms. If you do not agree, do not use the service.",
+    "updated": "Last updated: [SET_PUBLICATION_DATE]",
+    "intro": "These Terms of Service govern your access to and use of BreezeMail, an email service provided by Breeze Technologies Solutions (\"Breeze\", \"we\", \"us\" or \"our\"). BreezeMail offers Send, for transactional and permission-based marketing email, and Mail, for mailboxes on your own domain. By creating an account or using the service, you agree to these Terms. If you do not agree, do not use BreezeMail.",
     "sections": [
       {
         "title": "1. The service",
         "body": [
-          "Send lets you send transactional email through an HTTPS API, an SMTP relay, or an MCP server, and manage sending domains, contacts, suppressions and delivery events. Delivery runs on Amazon SES, which acts as our sending infrastructure.",
+          "Send lets you send transactional and permission-based marketing email through an HTTPS API, an SMTP relay or an MCP server, and manage sending domains, contacts, suppressions and delivery events. Email delivery is provided through the sending infrastructure identified in the current BreezeMail service documentation.",
           "Send comes in tiers: Free and Starter have a daily sending limit (UTC), and Pro and Scale include a monthly volume. You are responsible for choosing the tier that fits your volume. On Free and Starter, sends continue up to 50% past the daily limit at no extra charge, then wait in a queue for the next UTC day; once that queue reaches 3× the daily limit, new sends are refused. On monthly Pro and Scale, sends past the included volume are billed as overage, which comes switched on and can be turned off in Billing, as described on the pricing page.",
-          "Mail provides mailboxes on your domain, for people and for AI agents: receive, read, organize and answer messages on the website, in the apps, over IMAP and SMTP, through the API or over MCP. It is bought as a plan (Solo, Duo or Equipe), with the number of mailboxes, the storage, the outbound recipients per month and the received messages per month shown on the pricing page at the time of purchase. Outbound usage counts the recipients in To, Cc and Bcc of each sent message. Mail has no overage: when an allowance runs out, sending stops until the next month, and incoming messages past the allowance or with storage full may be refused, with a notice to the sender.",
-          "You can also connect accounts you already have with other providers (such as Gmail, iCloud, Yahoo, Zoho, Outlook or another IMAP account) to Mail at no cost, within the limits shown in the product. Those accounts remain subject to the provider's terms; MepMail uses the access you grant only to read the Inbox and send the messages you write, and you can disconnect them at any time. If you give an AI agent access to a mailbox, you choose its permissions: without the send permission, every send waits for your approval. You are responsible for what the agent sends on your behalf."
+          "Mail provides mailboxes on your domain for people and AI agents. You can receive, read, organise and reply to messages through the website, supported apps, IMAP, SMTP, the API or MCP. Available plans, mailbox counts, storage, outbound recipient allowances and monthly inbound-message allowances are shown on the pricing page at the time of purchase. Outbound usage counts each recipient in To, Cc and Bcc. Mail has no overage billing: when an allowance is exhausted, sending stops until the next billing period. Incoming messages may be refused when the applicable allowance or mailbox storage limit is reached, with a notice to the sender where supported.",
+          "You may also connect eligible accounts held with other email providers to Mail, subject to the connection options and limits displayed in the product. Those accounts remain subject to their providers' terms. BreezeMail uses the access you grant to provide the features you request, such as reading messages and sending replies, and you can disconnect an account at any time. If you give an AI agent access to a mailbox, you control its permissions. Where send approval is available, you can require approval before an agent sends a message. You are responsible for messages sent by an agent acting under permissions you granted."
         ]
       },
       {
         "title": "2. Your account",
         "body": [
-          "You must provide accurate account information, keep your credentials and API keys secret, and be at least 18 years old (or the age of majority where you live). You are responsible for all activity under your account and for the content you send.",
+          "You must provide accurate account information, keep your credentials and API keys secure, and be at least 18 years old or the age of majority in your jurisdiction, whichever is higher. You are responsible for activity under your account and for the content you send.",
           "You must have a lawful basis and a legitimate purpose for each recipient, with appropriate opt-in for marketing and evidence of permission where required. Honor opt-outs and do not send again to suppressed recipients. An existing customer relationship alone does not authorize unsolicited prospecting. A content check does not establish consent or a lawful purpose; you remain responsible for both."
         ]
       },
       {
         "title": "3. Acceptable use",
         "body": [
-          "Access to sending is subject to the verification and limits described in this policy.",
+          "Access to sending is subject to verification, account status, risk controls and the limits described in this section and in the applicable plan.",
           "Test mode — not approved for production sending: sending is restricted to the account holder’s verified email address, with up to 10 sends per day. Sending another message to the same holder consumes the allowance again; an idempotent retry of the same message does not.",
-          "Provisional or risk-restricted sending: progressive caps may apply to eligible accounts: 3 new, distinct recipients within the first 1 hour, 5 within the first 24 hours and 10 within the first 168 hours. All windows start at the same activation authorized and recorded by MepMail on the server, not at account creation or domain registration. These are cumulative caps, not additional allowances: the first 3 recipients count toward the 5, and those 5 count toward the 10. Sending again to an already counted recipient does not add a new distinct recipient, but other sending quotas still apply.",
+          "Provisional or risk-restricted sending: progressive caps may apply to eligible accounts: 3 new, distinct recipients within the first 1 hour, 5 within the first 24 hours and 10 within the first 168 hours. All windows start at the same activation authorized and recorded by BreezeMail on the server, not at account creation or domain registration. These are cumulative caps, not additional allowances: the first 3 recipients count toward the 5, and those 5 count toward the 10. Sending again to an already counted recipient does not add a new distinct recipient, but other sending quotas still apply.",
           "Approved production sending: the effective sending allowance follows the contracted plan, subject to safe sending rates, provider capacity and applicable protective restrictions. The provisional 3/5/10 recipient caps are not a daily or weekly ceiling for approved production sending and do not replace the plan’s monthly allowance. They apply only in an eligible provisional or risk-restricted state, including a return to that state based on risk assessment, not merely because of the plan’s volume.",
           "Suspended sending: no new sends are permitted. A sending suspension applies across sending channels; receiving and reading may remain available where applicable and safe, as described in section 8.",
-          "MepMail determines and records the sending state and any release on the server based on verification and risk assessment. Stricter limits or a review may apply. Payment alone does not approve production sending. A paid plan, account or domain age, a different domain, an allow decision or a new API key does not bypass risk controls, suppressions or suspensions. Replies and received messages do not automatically unlock sending. Consent, legitimate purpose, opt-outs and the abuse prohibitions continue to apply at every volume.",
-          "MepMail is for transactional and permission-based marketing email and for mailboxes in legitimate use. You may not use the service to:"
+          "BreezeMail determines and records sending status and any approval or release on its servers based on verification and risk assessment. Additional limits or a review may apply. Payment does not, by itself, approve production sending. A paid plan, account or domain age, a different domain, an allow decision or a new API key does not bypass risk controls, suppressions or suspensions. Replies and received messages do not automatically unlock sending. Consent, legitimate purpose, opt-outs and the abuse prohibitions apply at every volume.",
+          "BreezeMail is for transactional and permission-based marketing email and for mailboxes in legitimate use. You may not use the service to:"
         ],
         "list": [
           "Send unsolicited email or unsolicited prospecting (cold outreach), including bulk spam, or email to purchased, rented or scraped lists.",
@@ -46,43 +46,43 @@
       {
         "title": "4. Spam complaints and reputation",
         "body": [
-          "Email deliverability depends on sender reputation. If your sending generates spam complaints, bounces or blocklist listings, we may pause sending, require changes, or suspend the account. In severe cases we may terminate immediately without refund, as described in the Refund Policy."
+          "Email deliverability depends on sender reputation and recipient-side systems. If your sending generates spam complaints, excessive bounces or blocklist listings, Breeze may pause sending, require corrective action or suspend the account. Serious or repeated violations may result in termination without refund, as described in the Refund Policy."
         ]
       },
       {
         "title": "5. Plans, billing and overage",
         "body": [
-          "Paid plans are billed in advance, monthly or yearly, through Stripe: in US dollars or, in Brazil, in reais, by card or Pix. With Pix, each period is paid by invoice, due within 5 days, with no automatic charge. Send volume is counted per distinct recipient, as our delivery infrastructure counts it. On monthly Pro and Scale, sends past the included volume are billed at the plan's overage rate, up to 5× that volume; overage comes switched on and can be turned off in Billing. Annual plans, Free and Starter have no overage billing.",
-          "A team's first Mail plan can have 7 days free with a card. Billing starts automatically when the trial ends unless you cancel before, and a reminder arrives 2 days before it ends. During the trial, sending from Mail has a lower limit, shown at checkout. The free trial does not apply to Pix.",
-          "If a payment fails or an invoice goes unpaid, we may suspend sending and the use of Mail mailboxes until it is settled. Prices may change with at least 30 days' notice; changes never apply retroactively to a period already paid."
+          "Paid plans are billed in advance on the billing schedule and using the payment methods shown at checkout. The checkout page identifies the currency, taxes (where applicable), payment processor and renewal terms. Send volume is counted per distinct recipient as recorded by the delivery infrastructure. Any applicable overage rates, limits and opt-out controls are disclosed on the pricing page and in Billing before they apply. Do not rely on the payment methods, currencies or processor named in any earlier version of these terms unless they are shown in your checkout.",
+          "A Mail plan may include a free trial where this is expressly shown at checkout. The checkout page states the trial duration, payment requirement, usage limits and date on which paid billing begins. Unless you cancel before the trial ends, the subscription converts to a paid plan as disclosed at checkout.",
+          "If a payment fails or an invoice remains unpaid, Breeze may restrict paid features or suspend sending and mailbox access until the outstanding amount is settled. Prices may change with at least 30 days' notice. A price change will not apply retroactively to a billing period already paid."
         ]
       },
       {
         "title": "6. Cancellation",
         "body": [
-          "You can cancel at any time from the dashboard. Cancelling stops future renewals; the account stays active until the end of the paid period and then moves to Send's free tier with its sending limits. On Mail, cancelling also takes effect at the end of the paid period, and keeping and deleting mailboxes and messages follow the Privacy Policy, including restoring a deleted mailbox for 30 days. Refunds follow the Refund Policy."
+          "You can cancel a subscription through the dashboard where that option is available. Cancellation stops future renewals; access generally continues until the end of the current paid period unless the account is suspended or terminated under these Terms. After the paid period, the account may move to an available free tier, if offered. Mailbox and message retention, export and deletion are governed by the Privacy Policy. Refunds are governed by the Refund Policy."
         ]
       },
       {
         "title": "7. Availability and delivery",
         "body": [
-          "We aim for high availability, but during the open beta the service is provided \"as is\", without a guaranteed SLA. We may perform maintenance and may change or discontinue features.",
-          "We cannot guarantee that any individual email will be accepted, delivered or read: recipient servers, filters and blocklists are outside our control. Our delivery infrastructure's event data is the reference for what happened to a message."
+          "Breeze aims to keep BreezeMail available and reliable. Features may be changed, maintained, temporarily unavailable or discontinued. Unless Breeze expressly publishes a service-level agreement applicable to your plan, the service is provided without a guaranteed uptime SLA.",
+          "Breeze cannot guarantee that any individual email will be accepted, delivered or read. Recipient servers, filtering systems, mailbox rules and blocklists are outside Breeze's control. Delivery events reported by the service's delivery infrastructure are the primary record of the processing status known to Breeze."
         ]
       },
       {
         "title": "8. Suspension and termination",
         "body": [
-          "We may suspend or terminate your account if you violate these terms, if required by law, or to protect the service, recipients or other customers. You may delete your account at any time.",
+          "Breeze may suspend or terminate your account if you breach these Terms, if required by law, or where reasonably necessary to protect BreezeMail, recipients, other customers or the security and integrity of the service. You may request deletion of your account as described in the Account Deletion Policy.",
           "When there are signs of phishing, fraud, impersonation or any other use prohibited in section 3, we may suspend the account immediately and without notice, even before its first send. Sending restrictions and suspensions may apply across Send and Mail, including queued messages and sends through the website, apps, API, SMTP, MCP and integrations. Changing the sender, domain, account, key, plan or an allow decision must not bypass them. Where applicable and safe, receiving and reading remain available during a sending restriction; this is not a guarantee of access during an account suspension.",
-          "Accounts suspended for these reasons are not eligible for a refund of any amount paid, including within the 7-day guarantee, and chargebacks will be disputed with the evidence of the case. We may share that evidence with our infrastructure providers and with authorities when required or to stop the abuse.",
+          "Accounts suspended or terminated for prohibited activity may be ineligible for refunds, including any introductory guarantee, to the extent permitted by applicable law and as described in the Refund Policy. Breeze may preserve and share relevant evidence with its infrastructure and service providers, payment processors, affected parties or competent authorities where reasonably necessary to investigate, prevent or report abuse or comply with law.",
           "Sections that by their nature should survive termination (billing, liability, governing law) survive."
         ]
       },
       {
         "title": "9. Intellectual property",
         "body": [
-          "The MepMail software is open source under the AGPL and can be self-hosted; the hosted service, brand and documentation are ours. Your data — contacts, messages, mailboxes and domains — remains yours. We claim no ownership over it."
+          "BreezeMail software components may be made available under open-source licences, including the AGPL where applicable. The licence for each component governs its use. The hosted BreezeMail service, Breeze branding, website and documentation are owned by or licensed to Breeze Technologies Solutions. Your data, including contacts, messages, mailboxes and domains, remains yours. Breeze does not claim ownership of your data."
         ]
       },
       {
@@ -94,203 +94,204 @@
       {
         "title": "11. Changes to these terms",
         "body": [
-          "We may update these terms. Material changes are announced by email or on this page at least 15 days before they take effect. Continuing to use the service after the effective date means you accept the new terms."
+          "Breeze may update these Terms from time to time. Material changes will be announced by email or on the BreezeMail website before they take effect. The notice will identify the effective date. Continued use after that date constitutes acceptance, to the extent permitted by applicable law."
         ]
       },
       {
         "title": "12. Governing law",
         "body": [
-          "These terms are governed by the laws of Brazil, where the service is operated. Disputes are settled in the courts of Paranavaí, Paraná, Brazil, unless mandatory consumer law in your country provides otherwise."
+          "These Terms are governed by the law of [CONFIRM_GOVERNING_LAW]. Any dispute will be brought before the courts of [CONFIRM_JURISDICTION_AND_COURTS], subject to any mandatory consumer-protection or data-protection rights that apply in your place of residence."
         ]
       }
     ],
-    "contact": "Questions about these terms: suporte@mepmail.dev"
+    "contact": "[CONFIRM_SUPPORT_EMAIL]"
   },
   "privacy": {
     "title": "Privacy Policy",
-    "updated": "Last updated: October 18, 2026",
-    "intro": "This policy explains what data MepMail collects, how it is used and what choices you have. It is short on purpose: collect little, encrypt what is sensitive and name the providers.",
+    "updated": "Last updated: [SET_PUBLICATION_DATE]",
+    "intro": "This Privacy Policy explains how Breeze Technologies Solutions (\"Breeze\", \"we\", \"us\" or \"our\") collects, uses, stores and shares personal data when you use BreezeMail. It also explains the choices and rights available to you. This policy should be read together with the Terms of Service.",
     "sections": [
       {
         "title": "1. In short",
         "body": [],
         "list": [
-          "We collect the data needed to run the account, Send, Correio and billing. Advertising measurement is optional, depends on your permission and never runs in the Android app.",
-          "The content of emails, sent and received, and attachments are encrypted at rest. We do not sell that content and do not use it to train AI models.",
-          "To protect everyone's delivery, a sample of the emails sent through Send goes through an automated abuse check by an AI provider named below.",
-          "Payments run on Stripe, by card or Pix; we never see or store your card number.",
-          "We work with a short list of providers, named below, including the AI ones behind the abuse check and support.",
-          "You can export or delete your data at any time."
+          "We process the information needed to operate BreezeMail, manage accounts, provide Send and Mail, prevent abuse and handle billing.",
+          "BreezeMail's handling of message content, attachments and credentials is described below. Encryption and access-control statements must reflect the controls actually enabled in production.",
+          "To protect the service and recipients, selected information about messages sent through Send may be reviewed using automated abuse-detection tools. The exact data, tools and subprocessors are identified below.",
+          "Payments are handled by the payment processor identified at checkout. Breeze does not receive full payment-card details unless expressly stated.",
+          "We use infrastructure and service providers to operate BreezeMail. The providers and the data they process must be listed accurately in this policy.",
+          "You can exercise the data rights available to you under applicable law and use the account controls described in the product."
         ]
       },
       {
         "title": "2. Data we collect",
         "body": [],
         "list": [
-          "Account: name, email, password (stored as a hash) and team membership. If you sign in with Google, we receive your name, email and profile picture from it.",
-          "Billing: plan, payment status and invoice references. Card data goes straight to Stripe; with Pix, Stripe creates and confirms the payment.",
-          "Send: sending domains, the contacts and audiences you add, suppressions, templates, broadcasts and message metadata (recipient, subject, status and delivery events). When you turn tracking on for a domain, also the recipients' open and click events.",
-          "Send message content: the HTML and text you send, encrypted at rest.",
-          "Correio: the received and sent messages, drafts and attachments of your mailboxes, encrypted at rest, plus folders, rules, approved or blocked senders and preferences.",
-          "External accounts you connect (Gmail, Outlook, Hotmail, Microsoft 365 and others): the app password or, when you sign in with Microsoft or Google, only the refresh token, stored encrypted; and copies of that account's Inbox messages.",
-          "Support: the conversations in the support chat and by email, with the images you attach. When you are signed in, the chat receives your account's identification (name, email, team, plan and mailbox count).",
-          "Technical data: IP address, user agent, session cookies and application and API request logs, with secrets redacted.",
-          "Signup security: we record the signup email domain, mail-routing availability, domain registration age when available, a keyed code (HMAC) of the connecting IP address, the originating network (ASN) when available, signup velocity and risk reason codes. We do not store the raw IP address in this risk record, infer that a mailbox accepts all addresses, or send an additional verification message for this check.",
-          "Optional advertising measurement: public pages visited, Meta and Google cookie and click identifiers, clicks to create an account, the sign-up completion and checkout-start and first paid-plan purchase events, with value and currency. We do not send names, emails, phone numbers, contacts, recipients or message content for this purpose."
+          "Account information: name, email address, password hash, team membership and authentication details. If you use a third-party sign-in option, we receive the profile information authorised by that provider.",
+          "Billing information: plan, subscription status, payment status, invoices and transaction references. Payment credentials are handled by the processor identified at checkout.",
+          "Send information: sending domains, contacts and audiences you add, suppressions, templates, campaigns, message metadata (such as recipient, subject, status and delivery events) and, if tracking is enabled, open and click events.",
+          "Send content: the HTML and text content of messages submitted through Send, together with any attachments or related content processed to provide the service. [CONFIRM ENCRYPTION AND RETENTION DETAILS.]",
+          "Mail information: messages received and sent, drafts, attachments, folders, rules, approved or blocked senders and mailbox preferences. [CONFIRM ENCRYPTION, STORAGE AND RETENTION DETAILS.]",
+          "Connected external accounts: the credentials or authorisation tokens needed to connect the account, and the message data synchronised from that account. The exact scopes and data retained depend on the provider and connection method.",
+          "Support information: support conversations, emails and attachments you submit. When you are signed in, support may also receive account details needed to investigate your request.",
+          "Technical information: IP address, user agent, session cookies, application and API request logs, security events and diagnostic information. Secrets should be redacted from logs wherever practicable.",
+          "Abuse-prevention information: the limited technical and account signals used to detect suspicious registrations, spam, phishing, fraud and attempts to evade service limits. [CONFIRM THE EXACT SIGNALS, SOURCES AND RETENTION PERIODS.]",
+          "Optional analytics or advertising information: only the events and identifiers described in the cookie or consent controls presented to you. [CONFIRM WHETHER THIRD-PARTY ADVERTISING MEASUREMENT IS USED.]"
         ]
       },
       {
         "title": "3. How we use data",
         "body": [],
         "list": [
-          "To provide the service: authenticate you, deliver email through Amazon SES, receive and store Correio email, sync the external accounts you connect, show delivery events and enforce quotas and limits.",
-          "To bill and process refunds.",
-          "To protect the service: detect abuse, spam and phishing, including the automated check of a sample of the emails sent through Send, and prevent unauthorized access; and to meet legal obligations.",
-          "To help you in support.",
-          "To contact you about your account or material changes to the service."
+          "To provide BreezeMail: create and authenticate accounts, deliver and receive email, store and display mailbox content, synchronise connected accounts, show delivery events and enforce plan limits.",
+          "To administer subscriptions, process payments and handle refunds.",
+          "To protect users, recipients and the service by detecting spam, phishing, fraud, unauthorised access and other abuse.",
+          "To provide customer support and respond to requests.",
+          "To communicate service notices, security alerts, billing information and material policy or product changes.",
+          "To comply with applicable legal obligations and establish, exercise or defend legal claims."
         ]
       },
       {
-        "title": "4. Correio, external accounts and mailbox features",
+        "title": "4. Mail, external accounts and mailbox features",
         "body": [
-          "Your mailboxes' messages are stored encrypted, with per-team keys. Only the people and agents with access to a mailbox read it through MepMail. Our team does not read mailbox content, except with your consent, for security or when the law requires it."
+          "Breeze processes mailbox content to provide the Mail features you request, including receiving, storing, displaying, searching and sending messages. Access by Breeze personnel is restricted and may occur only where necessary for support you request, security and abuse investigations, service operation or compliance with law. [CONFIRM THE ACTUAL ENCRYPTION MODEL, KEY MANAGEMENT AND PERSONNEL ACCESS CONTROLS BEFORE PUBLICATION.]"
         ],
         "list": [
-          "External accounts: MepMail reads the Inbox of the account you connect without marking, moving or deleting anything at the provider. The first time, it brings the last 30 days of messages (up to 500); then the new ones, every few minutes. Replies leave through the provider's own sending server, with your address. When you disconnect, we delete the copies and the credential; nothing changes at the provider.",
-          "Search: what you type in search reaches our server, which turns each word into a code (HMAC) under a key of your team to look up a blind index that stores no text. We do not keep your searches as history. Because the query travels in the request address, it passes through Cloudflare and may stay in our web server's access logs, which we keep for up to 14 days for security and troubleshooting.",
-          "Translation: the Translate button uses your browser's own translator, on your device. MepMail sends the content to no translation service.",
-          "Sender pictures: to show the sender's logo or picture, our server looks up the BIMI record and the website icon of the sender's domain (for authenticated email only) and Gravatar, with a code (hash) of the sender's address. The lookups leave from our server, so these services do not see who is reading.",
-          "AI agents: if you connect an agent (MCP or API) to a mailbox, it reaches only what you allow, and sends can require your approval. You choose the agent's provider, which handles the data under its own terms."
+          "External accounts: when you connect an account, BreezeMail accesses only the permissions you authorise and that are required for the enabled features. The provider's own terms and privacy policy continue to apply. [CONFIRM SYNC SCOPE, FREQUENCY, INITIAL IMPORT LIMITS, SEND ROUTING AND DISCONNECTION DELETION BEHAVIOUR.]",
+          "Search: searches may be processed by BreezeMail servers to locate messages and other mailbox data. [CONFIRM WHETHER search terms are stored, indexed, encrypted or included in request/access logs, and the applicable log-retention period.]",
+          "Translation: [CONFIRM WHETHER translation is performed locally in the browser or by a third-party service, and identify that service if applicable.]",
+          "Sender pictures and logos: [CONFIRM WHETHER BreezeMail queries BIMI, domain favicons, Gravatar or other third-party services, and what identifiers are disclosed.]",
+          "AI agents: if you connect an agent through MCP or the API, it can access only the data and actions permitted by the credentials and permissions you configure. The AI provider you choose may process data under its own terms. You are responsible for reviewing those terms and granting appropriate access."
         ]
       },
       {
         "title": "5. Google and Microsoft data",
         "body": [
-          "When you connect a Google (Gmail) or Microsoft (Outlook, Hotmail, Microsoft 365) account, MepMail uses the access granted only to read that account's Inbox and send the messages you write from it, inside Mail. We do not use this data for advertising, do not sell it and do not transfer it to third parties, except to the infrastructure providers needed to run the feature, for security or when the law requires it. No one on our team reads these messages, except with your consent, for security or when the law requires it.",
-          "MepMail's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.",
-          "You can withdraw the access at any time: disconnect the account in MepMail, or remove the access in your Google or Microsoft account's security settings."
+          "If you connect a Google, Microsoft or other third-party account, BreezeMail uses the permissions you grant to provide the connected-account features you enable. Breeze does not use connected mailbox content for advertising or sell it. Data may be processed by infrastructure providers strictly as needed to operate the feature, protect the service or comply with law. Any access by Breeze personnel is limited to the circumstances described in this policy.",
+          "BreezeMail's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.",
+          "You can withdraw the access at any time: disconnect the account in BreezeMail, or remove the access in your Google or Microsoft account's security settings.",
+          "For Google user data, BreezeMail's access, use, storage and transfer of information received from Google APIs will comply with the Google API Services User Data Policy, including its Limited Use requirements, where applicable. You can revoke access through BreezeMail or the connected provider's account-security settings."
         ]
       },
       {
         "title": "6. Legal bases",
         "body": [
-          "Where the GDPR applies, we process data to perform our contract with you (running the service), on the basis of legitimate interest (security and abuse prevention), to meet legal obligations (billing records) and with your consent where required (non-essential cookies and connecting external accounts). Under the LGPD, the corresponding bases apply."
+          "Where the GDPR applies, Breeze processes personal data on the applicable legal bases, which may include performance of a contract, legitimate interests such as service security and abuse prevention, compliance with legal obligations and consent where required. Where other privacy laws apply, Breeze relies on the corresponding lawful bases and respects the rights those laws provide."
         ]
       },
       {
         "title": "7. Providers",
         "body": [
-          "We use a deliberately short list of providers to run the service. Most handle the data only on our behalf. Some also handle it under their own terms: Command Code and the providers that host its model, OpenCode and the provider of the support models, and Gravatar; that is why we describe each one below, with what it receives. Page metrics use Umami, which we host on our own servers, with no cookies and no cross-site tracking.",
-          "If you allow advertising measurement, Meta and Google receive the optional events described in this policy: Meta through the Pixel and the sign-up completion and purchase events, Google through Google Analytics on public pages and the sign-up completion and first paid-plan purchase events, which our server sends with the Meta and Google Analytics cookie identifiers and, for the purchase, the plan and value. These connections also share the IP address and browser information. Each company handles this data under its own privacy policy. We do not turn on Google signals or ad personalization, and measurement is not needed to use MepMail."
+          "Breeze uses third-party providers to host, secure, support and operate BreezeMail. The list below must identify the providers actually used in production, their roles, locations and the categories of data they receive. Do not publish inherited provider names or processing claims unless they have been verified for BreezeMail.",
+          "[CONFIRM AND LIST: application hosting and database provider; email delivery and inbound mail providers; object and backup storage; DNS/CDN/security provider; payment processor; abuse-detection or AI providers; customer-support platform; analytics; connected-account providers; and any other subprocessors.]",
+          "[CONFIRM WHETHER OPTIONAL analytics or advertising measurement is enabled. If enabled, identify each provider, the events and identifiers shared, the consent mechanism and the relevant privacy-policy links. If not used, remove all advertising-measurement references from this policy and the product.]"
         ],
         "list": [
-          "Contabo GmbH (Germany) — hosting for the application, the database, the Elozi support platform and our own metrics.",
-          "Amazon Web Services (United States; Ireland as a fallback) — Amazon SES delivers the Send and Correio emails and receives the mailboxes' emails, with the messages' content and metadata. The copy of each received email is kept for 30 days in private, encrypted AWS storage (Amazon S3), apart from the mailbox. The event queues (SQS and SNS) and the encryption keys (KMS) also run on AWS.",
-          "Stripe — card and Pix payments, invoices and receipts.",
-          "Cloudflare — DNS, CDN and network protection in front of our servers; the Turnstile challenge that can protect sign-in, sign-up and password reset; and storage (R2) of the database backups and of the images you upload (profile picture and team and signature logos, published by link).",
-          "Domain-registration RDAP operators and Team Cymru — signup security lookups. RDAP operators receive the signup domain to return its public registration date; Team Cymru receives a DNS lookup derived from the connecting IP address to identify its originating network (ASN). These lookups do not include the full email address, name, password or message content. The disposable-domain list and the RDAP service directory are kept locally in the application.",
-          "Command Code (Langbase, Inc., United States) — automated abuse check. It receives a sample of the emails already accepted by Send: sender, reply-to address, subject, visible text, link domains and attachment names, plus the team's name, plan, age and verified domains; never the recipients. It answers whether they show signs of phishing or spam with the DeepSeek V4.1 Flash model, which Command Code forwards to providers that host the model, under their terms. Under Command Code's policy, this content may be kept for up to 30 days to run and protect the service (we do not use its zero-retention mode) and is not used to train its models. It receives no Correio or external-account content.",
-          "Elozi (JE4NDEV's own support platform, the company behind MepMail, hosted on our servers) — the support chat and the suporte@mepmail.dev email, with AI assistants and human support. The conversations are stored in Elozi.",
-          "Gravatar (Automattic) — receives the code (hash) of a sender's address to show their picture.",
-          "OpenCode Go (Anomaly, United States) — the AI models (DeepSeek) of the support assistants: they receive the messages of the conversation or the support email, your account's identification when you are signed in and the images you attach. OpenCode states that it does not store this content and passes it to the model's provider. For the text model in use it publishes zero retention under an agreement renewed every month; the model that reads images has no published period.",
-          "Telegram — until October 2026, the internal notices to our team about each new sign-up (email, name, language and where the sign-up came from) went through Telegram. That notice is switched off and sends no new data; the notices already sent remain in the team's internal chat."
+          "[CONFIRM_APPLICATION_HOSTING_PROVIDER_AND_COUNTRY] — application, database and related hosting.",
+          "Amazon Web Services — [CONFIRM WHETHER SES, S3, SQS, SNS, KMS or other AWS services are used; specify the data handled, processing regions and retention periods for each service actually used.]",
+          "[CONFIRM_PAYMENT_PROCESSOR] — subscription payments, invoices, refunds and transaction records.",
+          "[CONFIRM_DNS_CDN_SECURITY_PROVIDER] — DNS, CDN, network protection, bot challenges and any object or backup storage.",
+          "[CONFIRM_ABUSE_DETECTION_PROVIDER] — automated or manual review of message content or metadata, including the exact fields shared, model/provider, retention and training terms.",
+          "[CONFIRM_SUPPORT_PROVIDER] — support chat and support email, including any AI support processing.",
+          "[CONFIRM_ANALYTICS_AND_ADVERTISING_PROVIDERS_OR_STATE_NONE] — analytics and advertising measurement, if enabled.",
+          "[CONFIRM_OTHER_SUBPROCESSORS_AND_PURPOSES_OR_STATE_NONE]"
         ]
       },
       {
         "title": "8. Retention",
         "body": [
-          "Account and Correio data are kept while the account is active. In Send, message content is deleted 30 days after sending; the metadata (recipient, subject, status and events) and the API request logs also go after 30 days, leaving only counters and aggregate results. Abuse-check results (score and reason, without the content) are kept for 90 days.",
-          "In Correio, received messages and drafts stay until you delete them: emptying the trash or deleting forever removes them at once. Messages sent from Correio are not deleted one by one, because they are the record of the send and count the period's sending usage: they are erased with the mailbox or with the account. A deleted mailbox can be restored for 30 days and is then erased with all its messages; if it sent email in the billing period under way, the erasure waits for that period to end. The copy of each received email kept at AWS is separate from the mailbox: deleting the message in Correio does not remove it there, and AWS deletes it automatically 30 days after it arrives. Backup copies expire within 30 days. An external account's copies and its credential are deleted when you disconnect it.",
-          "After an account is deleted, we remove personal data within 30 days, except where retention is required (for example, billing records kept for tax and accounting obligations) or where limited delivery logs are needed for security. Aggregated, non-identifiable statistics may be kept.",
-          "The advertising preference can be withdrawn through the footer link. Withdrawal stops new sends and cancels events still pending; it does not delete events that already reached Meta or Google. We do not send events from before your permission.",
-          "The reduced signup-risk signals and review decision are kept with the account or team they protect, while that record exists. They do not replace the separate retention period for raw access logs."
+          "Breeze retains account, service and mailbox data for as long as needed to provide BreezeMail, comply with legal obligations, resolve disputes and protect the service. The precise retention periods differ by data category and must be stated below once verified.",
+          "[CONFIRM SEND CONTENT, MESSAGE METADATA, API LOGS, ABUSE REVIEW RESULTS, MAILBOX CONTENT, DELETED MAILBOX RESTORATION WINDOW, INBOUND MAIL COPIES, BACKUPS AND CONNECTED-ACCOUNT DATA RETENTION PERIODS.]",
+          "After an account is deleted, Breeze deletes or de-identifies personal data within the periods stated here, except where retention is required by law or is reasonably necessary for security, fraud prevention, dispute resolution or legal claims. Aggregated information that does not identify an individual may be retained.",
+          "[CONFIRM WHETHER CONSENT-BASED ANALYTICS OR ADVERTISING EVENTS CAN BE WITHDRAWN, HOW WITHDRAWAL WORKS, AND WHETHER ALREADY-SHARED EVENTS CAN BE DELETED.]",
+          "[CONFIRM RETENTION PERIODS FOR SECURITY AND ABUSE-PREVENTION RECORDS, INCLUDING WHETHER ANY IP-DERIVED OR NETWORK-IDENTIFIER DATA IS STORED.]"
         ]
       },
       {
         "title": "9. Security",
         "body": [
-          "Traffic is encrypted in transit (TLS). Message content, attachments and external-account credentials are encrypted at rest. Passwords are stored as hashes. Access to production systems is limited to the operator, and API keys are stored only as hashes, with a short prefix for identification."
+          "Breeze uses technical and organisational measures designed to protect personal data, including encrypted connections where supported, access controls and credential-protection measures. Passwords and API keys should be stored using appropriate one-way hashing or equivalent protection. [VERIFY THE ACTUAL TLS, ENCRYPTION-AT-REST, KEY-MANAGEMENT, BACKUP, ACCESS-LOGGING AND PRODUCTION-ACCESS CONTROLS BEFORE MAKING MORE SPECIFIC SECURITY CLAIMS.]"
         ]
       },
       {
         "title": "10. Apps",
         "body": [
-          "The Windows and Linux apps, and the macOS and Android apps as they are released, show the same service as the website and follow this policy. The desktop app can keep a copy of messages for offline reading on the device itself, deleted when you sign out. The Android app sells nothing, shows no prices and runs no advertising measurement; it shows your plan and its period, and lets you cancel the renewal of a subscription you already have."
+          "BreezeMail applications provide access to the same account and service features available on the website, subject to each app's capabilities. Apps may store limited data locally to support offline access or improve performance. [CONFIRM WHICH APPS ARE RELEASED, WHAT DATA IS CACHED ON EACH DEVICE, HOW IT IS protected, AND WHEN LOCAL COPIES ARE DELETED.]"
         ]
       },
       {
         "title": "11. Your rights",
         "body": [
-          "Depending on where you live, you can ask to access, correct, port, restrict or delete your personal data, and object to processing. You can delete your account directly in the dashboard and reach us at suporte@mepmail.dev for any privacy request. We answer within 30 days."
+          "Depending on your location and applicable law, you may have the right to request access to, correction of, portability of or deletion of your personal data, to restrict or object to certain processing, and to withdraw consent. You may use available account controls or contact [CONFIRM_PRIVACY_CONTACT_EMAIL] to exercise your rights. You may also have the right to complain to a competent data-protection authority. Breeze will respond within the period required by law."
         ]
       },
       {
         "title": "12. International transfers",
         "body": [
-          "The application, the database and Elozi run in Germany (Contabo). AWS (in the United States and, as a fallback, Ireland), Stripe, Command Code, OpenCode and Gravatar process data in the United States and other countries where they operate, as does Telegram for the sign-up notices sent before it was switched off, and Cloudflare operates worldwide. Where the provider offers them, transfers rely on its standard contractual clauses or equivalent safeguards."
+          "BreezeMail and its providers may process data in countries other than the country where you live. Where required, Breeze uses an applicable transfer mechanism and safeguards, such as adequacy decisions or standard contractual clauses. [CONFIRM ACTUAL PROVIDER COUNTRIES, DATA LOCATIONS AND TRANSFER SAFEGUARDS BEFORE PUBLICATION.]"
         ]
       },
       {
         "title": "13. Cookies",
         "body": [
-          "Essential cookies keep the session, the language and your advertising preference. Optional Meta cookies, such as _fbp and _fbc, and Google cookies, such as _ga and _gcl_aw, are used only after you allow measurement. The preference starts without permission; refusing or withdrawing it keeps the service working. The “Advertising preferences” link in the footer lets you review the choice. Measurement is limited to the public offer pages and to confirmed checkout and payment events, with no dashboard or mailbox content. In the Android app there is no advertising measurement, even if the browser has the permission."
+          "BreezeMail uses essential cookies or similar technologies needed for sign-in, security, language and core service functionality. Non-essential analytics or advertising cookies are used only where enabled and where the required consent has been obtained. [CONFIRM THE ACTUAL COOKIE NAMES, PROVIDERS, PURPOSES, RETENTION PERIODS, CONSENT CONTROLS AND WHETHER ANY MOBILE APP USES TRACKING TECHNOLOGIES.]"
         ]
       },
       {
         "title": "14. Changes",
         "body": [
-          "We may update this policy. Material changes are announced by email or on this page before they take effect."
+          "Breeze may update this Privacy Policy when its practices, services or legal obligations change. Material changes will be announced by email or on the BreezeMail website before they take effect."
         ]
       }
     ],
-    "contact": "Privacy requests and questions: suporte@mepmail.dev"
+    "contact": "[CONFIRM_PRIVACY_CONTACT_EMAIL]"
   },
   "refund": {
     "title": "Refund Policy",
-    "updated": "Last updated: October 19, 2026",
-    "intro": "We want you to pay only if MepMail works for you. The free tier exists so you can validate the service with real email before spending anything.",
+    "updated": "Last updated: [SET_PUBLICATION_DATE]",
+    "intro": "Breeze wants you to be able to evaluate BreezeMail before committing to a paid plan. Available free-tier features and limits are shown on the pricing page.",
     "sections": [
       {
         "title": "1. Test free first",
         "body": [
-          "Every account starts free, with a daily sending ceiling and access to the full API, SMTP relay and MCP server. We recommend sending real email on the free tier before choosing a paid plan."
+          "Where a free tier is offered, you can use it to evaluate the service within its published limits before purchasing a paid plan. The features and limits available on the free tier are described on the BreezeMail pricing page."
         ]
       },
       {
         "title": "2. 7-day guarantee on your first payment",
         "body": [
-          "If you upgrade and are not satisfied, ask us within 7 days of your first payment and we refund it in full — no interrogation. One guarantee per account, on the first paid period, for card and Pix alike. On Correio's 7-day free trial, the 7 days count from the first charge, when the trial ends. The guarantee does not apply to accounts suspended for violating the Terms of Service (see section 6)."
+          "If BreezeMail offers a first-payment refund guarantee, its duration, eligibility and exclusions will be stated on the pricing page or at checkout. [CONFIRM WHETHER BREEZEMAIL WILL OFFER A 7-DAY FIRST-PAYMENT GUARANTEE, WHETHER IT APPLIES TO ALL PAYMENT METHODS, AND WHETHER IT IS ONE PER ACCOUNT.] Any guarantee is subject to applicable consumer-protection law and the abuse-related exclusions in this policy."
         ]
       },
       {
         "title": "3. After the first 7 days",
         "body": [
-          "After that window, payments by card or Pix are non-refundable and we do not refund unused volume pro-rata: you can cancel at any time and keep sending until the end of the paid period, then the account moves to the free tier."
+          "Except where required by law or expressly stated in a refund guarantee, payments are non-refundable after the applicable refund window. Unused volume or time is not refunded pro-rata unless required by law. You can cancel future renewal at any time and retain access until the end of the paid period, subject to the Terms of Service."
         ]
       },
       {
         "title": "4. Duplicate or accidental charges",
         "body": [
-          "If you were charged twice, charged after a cancellation, or charged by mistake, contact us and we refund the charge in full — this is not subject to the 7-day window."
+          "If you were charged twice, charged after a confirmed cancellation or charged in error, contact Breeze with the transaction reference. Verified duplicate or erroneous charges will be refunded to the original payment method, subject to payment-provider processing."
         ]
       },
       {
         "title": "5. Platform failures",
         "body": [
-          "If a send fails due to a technical failure on our side (not recipient-side filters, blocklists or bounces), tell us with the message IDs. We investigate and credit the affected volume or refund the equivalent amount, as appropriate."
+          "If a technical failure on Breeze's side prevents a paid feature from working, contact support with relevant message IDs, timestamps and diagnostic details. Breeze will investigate and, where appropriate, restore the affected service, credit the affected usage or issue a refund for the affected amount."
         ]
       },
       {
         "title": "6. Abuse and spam",
         "body": [
-          "Accounts suspended or terminated for violating the Terms of Service — spam, purchased lists, phishing, fraud, impersonating a person or brand, prohibited content — are not eligible for a refund of any amount, including within the 7-day guarantee.",
+          "Accounts suspended or terminated for violating the Terms of Service, including spam, purchased lists, phishing, fraud, impersonation or other prohibited activity, may be ineligible for a refund, to the extent permitted by applicable law. A suspension may occur before any message is sent where there are credible signs of abuse. Breeze may dispute chargebacks with relevant evidence, subject to applicable law.",
           "A suspension may happen before anything is sent when there are clear signs of abuse. Chargebacks in these cases are disputed with the evidence."
         ]
       },
       {
         "title": "7. How to request a refund",
         "body": [
-          "Email suporte@mepmail.dev from your account address (or tell us the account email) with the charge reference. Refunds are processed through Stripe back to the original payment method (a Pix payment goes back by Pix to the account that paid it), typically within 5–10 business days depending on your bank."
+          "To request a refund, contact [CONFIRM_SUPPORT_EMAIL] from your account email address or provide the account email and transaction reference. Approved refunds are returned through the original payment method where supported. Processing times depend on the payment provider and your bank."
         ]
       },
       {
@@ -302,53 +303,55 @@
       {
         "title": "9. Changes to this policy",
         "body": [
-          "We may update this policy. Changes apply to future purchases from the effective date, never retroactively."
+          "Breeze may update this policy. Changes apply to purchases made on or after the stated effective date and will not retroactively reduce rights attached to an earlier purchase."
         ]
       }
     ],
-    "contact": "Refund requests and questions: suporte@mepmail.dev"
+    "contact": "[CONFIRM_SUPPORT_EMAIL]"
   },
   "accountDeletion": {
-    "title": "Delete your MepMail account",
-    "updated": "Last updated: October 21, 2026",
-    "intro": "How to delete your MepMail account (the mepmail.dev website and the MepMail Android app, by Je4nDev), what is deleted and what is kept by legal obligation.",
+    "title": "Delete your BreezeMail account",
+    "updated": "Last updated: [SET_PUBLICATION_DATE]",
+    "intro": "This policy explains how to request deletion of your BreezeMail account, what information is deleted and what information may be retained where required by law or for legitimate security and operational purposes.",
     "sections": [
       {
         "title": "1. From the dashboard, right away",
         "body": [
-          "You delete the account yourself, on the website or in the app, and it takes effect immediately."
+          "If account deletion is available in your dashboard, you can initiate it there. The exact navigation and confirmation steps must match the current BreezeMail interface."
         ],
         "list": [
-          "Sign in at mepmail.dev or in the MepMail app.",
-          "Open Settings (mepmail.dev/settings) and scroll to Danger zone.",
-          "If you are the only owner of a team, first delete the team with Delete team or transfer ownership to another member.",
-          "Tap Delete my account and confirm. All your sessions are ended."
+          "Sign in at https://www.breez.email.",
+          "Open account settings and locate the account deletion option. [CONFIRM THE EXACT MENU PATH AND URL.]",
+          "If you are the only owner of a team, transfer ownership or delete the team first, if the product requires this.",
+          "Choose the account deletion option and complete the confirmation steps. Active sessions should be revoked as part of the deletion process."
         ]
       },
       {
         "title": "2. Without access to the account",
         "body": [
-          "If you cannot sign in, write to suporte@mepmail.dev from the address registered on the account and ask for deletion. We confirm the request comes from the account holder and delete the account within 30 days."
+          "If you cannot sign in, contact [CONFIRM_PRIVACY_CONTACT_EMAIL] from the email address registered to the account and request deletion. Breeze may ask for reasonable information to verify that the request comes from the account holder. Requests will be handled within the period required by applicable law."
         ]
       },
       {
         "title": "3. What is deleted",
         "list": [
-          "Right away: your user, your sessions and your access to teams.",
-          "When the team is deleted: contacts, emails, domains, API keys, templates, campaigns, members and the Mail mailboxes with their messages.",
-          "Within 30 days: the remaining personal data, including backups, which expire in that period."
+          "When the request is accepted: account access and active sessions are disabled.",
+          "When the relevant team or workspace is deleted: associated contacts, messages, domains, API keys, templates, campaigns, members and Mail mailboxes may also be deleted, subject to the product's ownership and deletion workflow.",
+          "Within the applicable retention period: remaining personal data and backup copies are deleted or rendered non-identifiable, except for information that must be retained by law or for permitted security purposes."
         ]
       },
       {
         "title": "4. What is kept",
         "list": [
-          "Billing records and invoices, for the period required by tax and accounting obligations.",
-          "Limited delivery logs, when needed for security and abuse prevention, for the period described in the Privacy Policy.",
-          "Aggregate statistics that identify no one."
+          "Billing records and invoices retained for the period required by tax, accounting and other legal obligations.",
+          "Limited delivery, security and abuse-prevention records retained where reasonably necessary and for the period stated in the Privacy Policy.",
+          "Aggregated statistics that do not identify an individual."
         ],
-        "body": ["The details of each period are in the Privacy Policy at mepmail.dev/privacy."]
+        "body": [
+          "The applicable retention periods and exceptions are described in the BreezeMail Privacy Policy at https://www.breez.email/privacy. [CONFIRM THIS URL AND ENSURE IT MATCHES THE LIVE POLICY ROUTE.]"
+        ]
       }
     ],
-    "contact": "Questions about deletion and privacy: suporte@mepmail.dev"
+    "contact": "[CONFIRM_PRIVACY_CONTACT_EMAIL]"
   }
 }
