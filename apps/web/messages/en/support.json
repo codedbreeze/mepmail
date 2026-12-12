@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Support at MepMail — email, docs, changelog",
-    "description": "Help with MepMail: email support, the docs, the changelog and answers on migration, domains, plan limits, billing and spam folders."
+    "title": "Support at BreezeMail — email, docs, changelog",
+    "description": "Help with BreezeMail: email support, the docs, the changelog and answers on migration, domains, plan limits, billing and spam folders."
   },
   "hero": {
     "eyebrow": "Support",
-    "title": "Support at MepMail",
-    "lead": "MepMail is founder-operated: the people who build it answer the email. Pick the channel that fits — most questions are already answered in the docs.",
+    "title": "Support at BreezeMail",
+    "lead": "BreezeMail is founder-operated: the people who build it answer the email. Pick the channel that fits — most questions are already answered in the docs.",
     "note": "For account questions, contact email support. Never share passwords, API keys or access codes.",
     "badges": [
       "Founder-operated",
@@ -14,7 +14,7 @@
       "Abuse reports acted on",
       "Docs · changelog · updates"
     ],
-    "ctaEmail": "Email suporte@mepmail.dev",
+    "ctaEmail": "Email support@breez.email",
     "ctaDocs": "Open the docs"
   },
   "channels": {
@@ -24,7 +24,7 @@
     "items": [
       {
         "name": "Email support",
-        "kind": "suporte@mepmail.dev",
+        "kind": "support@breez.email",
         "body": "Best for account, billing and deliverability questions the docs do not answer.",
         "bullets": [
           "Human support has no guaranteed response time.",
@@ -32,14 +32,14 @@
         ],
         "links": [
           {
-            "label": "suporte@mepmail.dev",
-            "href": "mailto:suporte@mepmail.dev"
+            "label": "support@breez.email",
+            "href": "mailto:support@breez.email"
           }
         ]
       },
       {
         "name": "Documentation",
-        "kind": "docs.mepmail.dev",
+        "kind": "docs.breez.email",
         "body": "Quickstart, concepts, integrations and the API reference — the same docs the dashboard links to.",
         "bullets": [
           "Sending domains and the DNS records to publish.",
@@ -48,7 +48,7 @@
         "links": [
           {
             "label": "Open the docs",
-            "href": "https://docs.mepmail.dev"
+            "href": "https://docs.breez.email"
           }
         ]
       },
@@ -83,19 +83,19 @@
     "title": "Questions we get most",
     "items": [
       {
-        "q": "What is MepMail for?",
+        "q": "What is BreezeMail for?",
         "a": "Two products in one account, on the same verified domain. Send serves your application's email (sign-ups, password resets, notifications and campaigns) by API, SMTP or MCP, with a dashboard, templates, contacts, broadcasts, webhooks and metrics. Mail gives mailboxes on your domain to people and AI agents. Use one, the other or both.",
         "link": {
           "label": "Documentation",
-          "href": "https://docs.mepmail.dev"
+          "href": "https://docs.breez.email"
         }
       },
       {
         "q": "How do I start sending?",
-        "a": "Visit mepmail.dev, select the correct organization, add a domain you control and complete DNS verification. Then create a key in API Keys with the permissions you need.",
+        "a": "Visit breez.email, select the correct organization, add a domain you control and complete DNS verification. Then create a key in API Keys with the permissions you need.",
         "link": {
           "label": "Getting started",
-          "href": "https://docs.mepmail.dev/quickstart"
+          "href": "https://docs.breez.email/quickstart"
         }
       },
       {
@@ -103,23 +103,23 @@
         "a": "Verification prepares your domain for Sending. Mailboxes are a separate service: registering a mailbox does not automatically change MX or enable receiving. Use the records shown in the dashboard for that domain.",
         "link": {
           "label": "Domains",
-          "href": "https://docs.mepmail.dev/concepts/domains"
+          "href": "https://docs.breez.email/concepts/domains"
         }
       },
       {
-        "q": "Can my agents use MepMail?",
+        "q": "Can my agents use BreezeMail?",
         "a": "Yes. Use the Send API or connect the MCP from the dashboard. With the mail permissions, the agent reads and drafts only in the mailboxes you choose. You allow direct sending or approve each reply. An agent key on the Mail MCP works too.",
         "link": {
           "label": "MCP",
-          "href": "https://docs.mepmail.dev/mcp"
+          "href": "https://docs.breez.email/mcp"
         }
       },
       {
         "q": "Can I receive email or import Gmail/Hotmail?",
-        "a": "Yes, with MepMail Mail: email inboxes on your domain for people and AI agents. Plans: Solo US$ 2.90/month with 1 mailbox, Duo US$ 5.90 with 3 or Equipe US$ 12.90 with 10; each plan's storage, sends and received messages are shared by its mailboxes, with up to 3 domains (10 on Equipe) and 7 days free with a card, and no Send plan is needed. Each mailbox needs a verified domain with receiving turned on. You can bring older mail over IMAP from your current provider; MBOX/PST files are not imported yet, and Google sign-in does not sync a Gmail inbox.",
+        "a": "Yes, with BreezeMail Mail: email inboxes on your domain for people and AI agents. Plans: Solo US$ 2.90/month with 1 mailbox, Duo US$ 5.90 with 3 or Equipe US$ 12.90 with 10; each plan's storage, sends and received messages are shared by its mailboxes, with up to 3 domains (10 on Equipe) and 7 days free with a card, and no Send plan is needed. Each mailbox needs a verified domain with receiving turned on. You can bring older mail over IMAP from your current provider; MBOX/PST files are not imported yet, and Google sign-in does not sync a Gmail inbox.",
         "link": {
           "label": "Mailboxes",
-          "href": "https://docs.mepmail.dev/mailboxes"
+          "href": "https://docs.breez.email/mailboxes"
         }
       },
       {
@@ -135,23 +135,23 @@
         "a": "Check domain verification, key permissions, quotas, suppressions and sending status in the logs. Acceptance or queuing does not prove delivery to the recipient inbox. For diagnosis, provide the time, HTTP status and request or message ID; do not share passwords or keys.",
         "link": {
           "label": "Suppressions",
-          "href": "https://docs.mepmail.dev/concepts/suppressions"
+          "href": "https://docs.breez.email/concepts/suppressions"
         }
       },
       {
         "q": "How do I migrate from Resend?",
-        "a": "Point the official Resend SDKs at MepMail's base URL, swap the API key, and move your domains and contacts. The free account can be migrated with npx @mepmail/cli migrate --from resend. The per-language guide walks through each SDK.",
+        "a": "Point the official Resend SDKs at BreezeMail's base URL, swap the API key, and move your domains and contacts. The free account can be migrated with npx @mepmail/cli migrate --from resend. The per-language guide walks through each SDK.",
         "link": {
           "label": "Docs: migrate from Resend",
-          "href": "https://docs.mepmail.dev/migrate-from-resend"
+          "href": "https://docs.breez.email/migrate-from-resend"
         }
       },
       {
         "q": "How do I report abuse or spam?",
-        "a": "Email suporte@mepmail.dev with the message id or the headers. We act on abuse reports, and sending that generates complaints can be paused or the account suspended.",
+        "a": "Email support@breez.email with the message id or the headers. We act on abuse reports, and sending that generates complaints can be paused or the account suspended.",
         "link": {
-          "label": "suporte@mepmail.dev",
-          "href": "mailto:suporte@mepmail.dev"
+          "label": "support@breez.email",
+          "href": "mailto:support@breez.email"
         }
       },
       {
@@ -159,7 +159,7 @@
         "a": "Not at the moment. Every sender uses Amazon SES's shared IPs, which SES monitors; your reputation comes from your verified domain, your list and your content.",
         "link": {
           "label": "Deliverability insights",
-          "href": "https://docs.mepmail.dev/concepts/deliverability-insights"
+          "href": "https://docs.breez.email/concepts/deliverability-insights"
         }
       },
       {
@@ -167,15 +167,15 @@
         "a": "We do not publish a platform-wide delivery rate. For each team, any confirmed complaint, or hard bounces strictly above 2%, in a rolling 24-hour window suspends sending. There is no minimum sample exemption. Below these thresholds, other admission and security controls still apply. A held message is not a delivered message; suspension preserves data and requires review.",
         "link": {
           "label": "Sending pauses",
-          "href": "https://docs.mepmail.dev/errors#sending-pauses-and-holds"
+          "href": "https://docs.breez.email/errors#sending-pauses-and-holds"
         }
       },
       {
         "q": "My account is under review or suspended. What now?",
-        "a": "We answer within 2 business days. To ask for a review or to appeal, write to suporte@mepmail.dev from the account address with the sending domain, the kind of email you send (transactional, marketing or agents) and where your list comes from. Never send passwords or API keys.",
+        "a": "We answer within 2 business days. To ask for a review or to appeal, write to support@breez.email from the account address with the sending domain, the kind of email you send (transactional, marketing or agents) and where your list comes from. Never send passwords or API keys.",
         "link": {
-          "label": "suporte@mepmail.dev",
-          "href": "mailto:suporte@mepmail.dev"
+          "label": "support@breez.email",
+          "href": "mailto:support@breez.email"
         }
       },
       {
@@ -191,12 +191,12 @@
   "close": {
     "title": "Nothing here answered it?",
     "body": "Send the account email and what you expected to happen — that is usually enough to get a concrete answer.",
-    "cta": "Email suporte@mepmail.dev"
+    "cta": "Email support@breez.email"
   },
   "assistant": {
     "eyebrow": "Support chat",
     "title": "Get an answer now",
-    "body": "MepMail's virtual assistant answers right away about domains, SMTP, the API, pricing and Mail. For account or billing questions, it points the way and Jean replies by email.",
+    "body": "BreezeMail's virtual assistant answers right away about domains, SMTP, the API, pricing and Mail. For account or billing questions, it points the way and Jean replies by email.",
     "available": "Virtual assistant · English and Portuguese",
     "pending": "Chat is being prepared. Email and documentation are available.",
     "open": "Open chat",
@@ -209,10 +209,10 @@
     "docs": "Read the documentation"
   },
   "chatWindow": {
-    "title": "MepMail support",
+    "title": "BreezeMail support",
     "body": "Chat with us here. If you are signed in, we already know which account and organization this is about.",
     "loading": "Opening the chat…",
-    "error": "We could not open the chat right now. Write to suporte@mepmail.dev.",
-    "email": "Prefer email? suporte@mepmail.dev"
+    "error": "We could not open the chat right now. Write to support@breez.email.",
+    "email": "Prefer email? support@breez.email"
   }
 }
