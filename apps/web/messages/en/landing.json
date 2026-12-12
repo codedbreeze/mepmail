@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "MepMail | Sending API, SMTP, Domain Mailboxes & Official MCP",
+    "title": "BreezeMail | Sending API, SMTP, Domain Mailboxes & Official MCP",
     "description": "Sending API, SMTP relay, and real mailboxes on your domain for apps and AI agents, with official MCP. Start free with 100 emails/day, no card.",
-    "domainTitle": "MepMail | Sending API, SMTP, Domain Mailboxes & Official MCP",
+    "domainTitle": "BreezeMail | Sending API, SMTP, Domain Mailboxes & Official MCP",
     "domainDescription": "Sending API, SMTP relay, and real mailboxes on your domain for apps and AI agents, with official MCP. Start free with 100 emails/day, no card."
   },
   "skip": "Skip to content",
-  "brandAria": "MepMail home",
+  "brandAria": "BreezeMail home",
   "navAria": "Main navigation",
   "nav": {
     "product": "Send",
@@ -31,9 +31,9 @@
     "downloadAria": "Download the app for Windows and Linux"
   },
   "announce": {
-    "text": "Your AI agents send email with the official MepMail MCP",
-    "correio": "New: email inboxes for your AI agents, with MepMail Mail",
-    "windows": "New: the MepMail Mail app for Windows and Linux"
+    "text": "Your AI agents send email with the official BreezeMail MCP",
+    "correio": "New: email inboxes for your AI agents, with BreezeMail Mail",
+    "windows": "New: the BreezeMail Mail app for Windows and Linux"
   },
   "lang": {
     "aria": "Page language"
@@ -54,9 +54,9 @@
       "Assisted onboarding by who builds the product"
     ],
     "demo": {
-      "subject": "Hello from MepMail",
+      "subject": "Hello from BreezeMail",
       "responseLabel": "Response",
-      "caption": "One base URL and the SDK you already use sends through MepMail."
+      "caption": "One base URL and the SDK you already use sends through BreezeMail."
     },
     "launchOffer": "{volume} deliveries/month for a recurring {price}. US$ 20 only for the first eligible monthly bill."
   },
@@ -79,8 +79,8 @@
         "body": "At Cloudflare, GoDaddy or any registrar. No hosting needed."
       },
       {
-        "title": "Connect it to MepMail",
-        "body": "Add the domain and publish the DNS records we show. With a Cloudflare token, MepMail writes them for you."
+        "title": "Connect it to BreezeMail",
+        "body": "Add the domain and publish the DNS records we show. With a Cloudflare token, BreezeMail writes them for you."
       },
       {
         "title": "Use the mailbox every day",
@@ -101,18 +101,18 @@
   },
   "stack": {
     "eyebrow": "Works with your stack",
-    "aria": "Integrations and languages that work with MepMail",
+    "aria": "Integrations and languages that work with BreezeMail",
     "note": "The community n8n node, Slack/Discord/Telegram notification channels, the official SDKs the API is compatible with (you change only the baseUrl and the key), Docker to self-host and plain cURL. Each integration uses the right credential: a Send key, a mailbox key or OAuth.",
     "pageCta": "See all integrations"
   },
   "compare": {
     "eyebrow": "Pricing without guesswork",
     "title": "Compare by the volume you actually send.",
-    "intro": "MepMail’s regular monthly price; Resend checked on 2026-10-16. SendGrid, Postmark and Mailgun retain the historical reference of 2026-09-27. Also compare features and terms.",
+    "intro": "BreezeMail’s regular monthly price; Resend checked on 2026-10-16. SendGrid, Postmark and Mailgun retain the historical reference of 2026-09-27. Also compare features and terms.",
     "tableAria": "Price comparison by volume",
     "columns": [
       "Emails/month",
-      "MepMail",
+      "BreezeMail",
       "Resend",
       "SendGrid",
       "Postmark",
@@ -128,12 +128,12 @@
     "title": "Estimate the difference at your volume.",
     "lead": "Regular monthly prices in USD. Resend checked on 2026-10-16; other references from 2026-09-27.",
     "volumeLabel": "Emails per month",
-    "ours": "MepMail",
+    "ours": "BreezeMail",
     "cheapest": "Lowest benchmark price ({name})",
     "savings": "Estimated difference: {percent}% (~{usd}/month)",
     "annual": "12 monthly differences: ≈ {usd}; this is not an annual quote",
     "cta": "Discuss my volume",
-    "ctaSubject": "MepMail calculator: {volume} emails/month",
+    "ctaSubject": "BreezeMail calculator: {volume} emails/month",
     "note": "USD/month. Resend checked on 2026-10-16; other providers retain historical prices from 2026-09-27. Includes the reference’s estimated overage where needed. Excludes taxes, introductory offers and annual discounts; features are not equivalent.",
     "a11y": "Monthly sending volume"
   },
@@ -148,8 +148,8 @@
     ]
   },
   "productProof": {
-    "caption": "Real MepMail templates. Click to open and customize.",
-    "alt": "Real MepMail gallery showing ready-made welcome, verification and commerce email templates",
+    "caption": "Real BreezeMail templates. Click to open and customize.",
+    "alt": "Real BreezeMail gallery showing ready-made welcome, verification and commerce email templates",
     "detail": "Choose a starting point. Your changes are saved when you click Save.",
     "allPlans": "Explore the full pricing catalog",
     "open": "Open template",
@@ -266,7 +266,7 @@
   "deliverability": {
     "eyebrow": "Deliverability and integration",
     "title": "Your domain. Sending visibility. Support from the builders.",
-    "body": "Use your own domain, verified with DKIM and MAIL FROM, and follow each send in the dashboard. Send through <api>api.mepmail.dev</api> or the SMTP relay with STARTTLS at <smtp>smtp.mepmail.dev:2587</smtp>. Get onboarding help directly from the MepMail team.",
+    "body": "Use your own domain, verified with DKIM and MAIL FROM, and follow each send in the dashboard. Send through <api>api.breez.email.dev</api> or the SMTP relay with STARTTLS at <smtp>smtp.breez.email:2587</smtp>. Get onboarding help directly from the BreezeMail team.",
     "note": "API compatibility is not feature parity: inbound, dedicated IPs and SSO are not part of this promise. Inbox placement also depends on your domain, your content and sending reputation."
   },
   "faq": {
@@ -312,7 +312,7 @@
     "title": "Let your AI agents send email.",
     "body": "Connect Claude, Cursor, Codex or any MCP client to your sending domain with the official <b>MCP server</b>. Use hosted OAuth with nothing to install, or run it locally with npx @mepmail/mcp.",
     "points": [
-      "Hosted: connect with OAuth at api.mepmail.dev/mcp.",
+      "Hosted: connect with OAuth at api.breez.email/mcp.",
       "Local: npx @mepmail/mcp with a dedicated API key.",
       "Hosted has the full toolset; the local package covers the core sending tools."
     ],
@@ -326,7 +326,7 @@
   },
   "footer": {
     "navAria": "Footer",
-    "tagline": "MepMail · Email on your domain for people and agents, plus sending for your app",
+    "tagline": "BreezeMail · Email on your domain for people and agents, plus sending for your app",
     "points": [
       "Send: API, SMTP and MCP on Amazon SES",
       "Mail: mailboxes for you, your team and your agents",
@@ -346,7 +346,7 @@
     "contact": "Contact",
     "credit": "Created by",
     "ghAria": "Je4nDev on GitHub",
-    "rights": "© 2026 MepMail. All rights reserved.",
+    "rights": "© 2026 BreezeMail. All rights reserved.",
     "sourceCode": "Source code · AGPL-3.0",
     "sourceDownload": "Download the corresponding source of this version for free",
     "sourceArchive": "Download this version",
@@ -405,8 +405,8 @@
     "title": "What the comparison includes",
     "example": "For 100,000 sends in a month, with no inbound emails, Resend lists Pro 100K at {pro}. Another option is Pro 50K + 50,000 extra emails: {overage} (US$ 20 + 50 × US$ 0.90). Scale 100K costs {scale}, with different features. Pro 100K is the lowest of these three options.",
     "pricingSource": "Plans and overage rates checked on 2026-10-16 in <link>Resend’s official pricing table</link>. The Resend column uses the lowest published cost for each volume, with overage where needed.",
-    "currency": "MepMail uses its actual BRL catalog price. Foreign prices are estimated in reais using the <link>Brazilian Central Bank closing sell rate</link> on {date}, US$ 1 = R$ {rate}. This is not a checkout quote and excludes taxes and currency fees.",
-    "capabilities": "MCP and inbound are not exclusive: Resend offers <resend>official MCP</resend> and <inboxes>inboxes for people and agents</inboxes>; Plunk also offers <plunk>MCP</plunk>. With MepMail, compare the review workflow, permissions and separate Mail and Send allowances."
+    "currency": "BreezeMail uses its actual BRL catalog price. Foreign prices are estimated in reais using the <link>Brazilian Central Bank closing sell rate</link> on {date}, US$ 1 = R$ {rate}. This is not a checkout quote and excludes taxes and currency fees.",
+    "capabilities": "MCP and inbound are not exclusive: Resend offers <resend>official MCP</resend> and <inboxes>inboxes for people and agents</inboxes>; Plunk also offers <plunk>MCP</plunk>. With BreezeMail, compare the review workflow, permissions and separate Mail and Send allowances."
   },
   "home": {
     "growth": {
@@ -416,7 +416,7 @@
       "sendPlans": "Compare Send plans",
       "mailPlans": "See Mail plans",
       "note": "<b>{free} emails/day free, no card.</b> Paid Send plans from <b>{starter}/month</b>.",
-      "trustLabel": "Delivery, safeguards and the person behind MepMail",
+      "trustLabel": "Delivery, safeguards and the person behind BreezeMail",
       "deliveryEyebrow": "Public delivery data",
       "deliveryTitle": "Check the numbers, not a promise.",
       "deliveryBody": "See our delivery, bounce and complaint data, the reporting period and the measurement methodology on our public delivery page.",
@@ -427,7 +427,7 @@
       "safetyLink": "Read the sending rules",
       "founderEyebrow": "Built in Brazil",
       "founderTitle": "Talk to the person building it.",
-      "founderBody": "I’m Jean, the developer behind MepMail. Have a migration question or need help choosing between Send and Mail? Talk to me directly.",
+      "founderBody": "I’m Jean, the developer behind BreezeMail. Have a migration question or need help choosing between Send and Mail? Talk to me directly.",
       "founderLink": "Jean on X · @JE4NVRG"
     },
     "doorsAria": "Where to start: Mail or Send",
