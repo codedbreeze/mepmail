@@ -1,7 +1,7 @@
 {
-  "appName": "MepMail",
+  "appName": "BreezeMail",
   "meta": {
-    "title": "MepMail · Sending API, SMTP, Domain Mailboxes & MCP",
+    "title": "BreezeMail · Sending API, SMTP, Domain Mailboxes & MCP",
     "description": "Sending API, SMTP relay, and real mailboxes on your domain for apps and AI agents, with official MCP. Send starts free with 100 emails/day, no card."
   },
   "copy": "Copy",
@@ -140,7 +140,7 @@
     "unknown": "No advertising permission has been given."
   },
   "versionNotice": {
-    "text": "A new version of MepMail is available.",
+    "text": "A new version of BreezeMail is available.",
     "reload": "Reload",
     "dismiss": "Dismiss"
   },
