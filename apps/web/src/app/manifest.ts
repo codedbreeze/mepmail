@@ -4,8 +4,8 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "MepMail",
-    short_name: "MepMail",
+    name: "BreezeMail",
+    short_name: "BreezeMail",
     description: "Email for your products, your team and your agents.",
     start_url: "/emails",
     scope: "/",
