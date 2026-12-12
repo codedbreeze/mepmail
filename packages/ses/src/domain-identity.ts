@@ -15,7 +15,7 @@ export const SES_REGIONS = ["us-east-1", "eu-west-1", "sa-east-1", "ap-northeast
 export type SesRegion = (typeof SES_REGIONS)[number];
 
 /** BYODKIM selector for newly created domain identities. */
-export const DKIM_SELECTOR = "mepmail";
+export const DKIM_SELECTOR = "breezemail";
 /** Fallback for existing rows created before the branded selector changed. */
 export const LEGACY_DKIM_SELECTOR = "millionsend";
 
