@@ -1,6 +1,6 @@
 {
   "id": "/mail",
-  "name": "MepMail Correio",
+  "name": "BreezeMail Correio",
   "short_name": "Correio",
   "description": "Your inbox and your agents, in one place.",
   "start_url": "/mail?source=home-screen",
