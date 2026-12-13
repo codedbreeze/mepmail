@@ -82,7 +82,7 @@ const config: NextConfig = {
       "img-src 'self' data: blob: https:",
       "font-src 'self'",
       // Umami envia pageviews e eventos por fetch/beacon para a própria origem.
-      `connect-src 'self' ${UMAMI_ORIGIN} ${DESKTOP_IPC}`,
+      `connect-src 'self' ${UMAMI_ORIGIN} ${DESKTOP_IPC} https://api.breez.email`,
       "media-src 'self'",
       "object-src 'none'",
       // Turnstile renders its challenge in a Cloudflare frame.
